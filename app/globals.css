@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  margin: 20px;
+}
+
+.barra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.barra label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.barra fieldset label {
+  display: inline-flex;
+  flex-direction: row;
+  margin-right: 6px;
+}
+
+.mensaje {
+  font-weight: bold;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 4px 6px;
+  text-align: left;
+}
+
+th {
+  background: #f0f0f0;
+}
+
+.codigo {
+  color: #0645ad;
+}
